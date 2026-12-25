@@ -1,0 +1,1 @@
+const {spawnSync}=require("child_process");const path=require("path");const fs=require("fs");const input=fs.readFileSync(0);const result=spawnSync("python3",[path.join(__dirname,"main.py")],{input});if(result.stdout)process.stdout.write(result.stdout);if(result.stderr)process.stderr.write(result.stderr);process.exit(result.status??1);
